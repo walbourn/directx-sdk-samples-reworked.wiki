@@ -49,6 +49,12 @@ _Note that this functionality has been integrated into the DirectXTex library._
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/BC6HBC7-DirectCompute-35e8884a)
 
+# Collision
+
+This sample demonstrates DirectXMath using the DirectX Tool Kit and DXUT for Direct3D 11 framework for Win32 desktop applications.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXMath-Win32-Sample-f365b9e5)
+
 # ComputeShaderSort11
 
 This sample demonstrates the basic usage of the DirectX 11 Compute Shader 4.0 feature to implement a bitonic sort algorithm. It also highlights the considerations that must be taken to achieve good performance.
