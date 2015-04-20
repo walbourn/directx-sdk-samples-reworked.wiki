@@ -23,8 +23,27 @@ The D3D11InstallHelper sample is designed to simplify detection of the Direct3D 
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/Direct3D-11-Install-Helper-3044575e)
 
-#Direct3D11Tutorials
+# Direct3D11Tutorials
 
 This is the DirectX SDK's Direct3D 11 tutorial series updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Tutorial-Win32-829979ef)
+
+# BasicHLSL11
+
+This sample loads a mesh, create vertex and pixel shaders from files, and then uses the shaders to render the mesh.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Basic-DXUT-Win32-Samples-e59c0682)
+
+# EmptyProject11
+
+This sample is a bare-bones DXUT application provided as a convenient starting point for your own Win32 desktop Direct3D 11 application. This is the minimum needed to get a DXUT-based application running, but it does nothing but clear the screen to a background color.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Basic-DXUT-Win32-Samples-e59c0682)
+
+# SimpleSample11
+
+This sample can be used as a starting point for your own Win32 desktop Direct3D 11 application. This builds on EmptyProject11 by adding a simple status HUD, common controls, and access to the device settings dialog. 
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Basic-DXUT-Win32-Samples-e59c0682)
+
