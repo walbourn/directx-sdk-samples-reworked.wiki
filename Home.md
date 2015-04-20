@@ -35,11 +35,23 @@ This is the DirectX SDK's Direct3D Tutorial08, Tutorial09, and Tutorial10 sample
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/DXUT-Tutorial-Win32-Sample-fe15e440)
 
+# BasicCompute11
+
+This sample shows the basic usage of DirectX11 Compute Shader (aka DirectCompute) by implementing array A + array B.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCompute-Basic-Win32-7d5a7408)
+
 # BasicHLSL11
 
 This sample loads a mesh, create vertex and pixel shaders from files, and then uses the shaders to render the mesh.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Basic-DXUT-Win32-Samples-e59c0682)
+
+# ComputeShaderSort11
+
+This sample demonstrates the basic usage of the DirectX 11 Compute Shader 4.0 feature to implement a bitonic sort algorithm. It also highlights the considerations that must be taken to achieve good performance.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCompute-Basic-Win32-7d5a7408)
 
 # EmptyProject11
 
