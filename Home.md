@@ -29,14 +29,6 @@ Compute Shader allows more general algorithms to be implemented on the GPU. Whil
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCompute-Graphics-425de5a8)
 
-# BC6HBC7EncoderCS
-
-This sample implements BC6H/BC7 encoding/decoding using DirectCompute 4.0 acceleration. BC6H and BC7 are two new block-compressed texture formats introduced in Direct3D 11 that target much better visual quality than previous BC texture formats.
-
-_Note that this functionality has been integrated into the DirectXTex library._
-
-See [MSDN Code Gallery](https://code.msdn.microsoft.com/BC6HBC7-DirectCompute-35e8884a)
-
 # BasicCompute11
 
 This sample shows the basic usage of DirectX11 Compute Shader (aka DirectCompute) by implementing array A + array B.
@@ -48,6 +40,14 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCom
 This sample loads a mesh, create vertex and pixel shaders from files, and then uses the shaders to render the mesh.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Basic-DXUT-Win32-Samples-e59c0682)
+
+# BC6HBC7EncoderCS
+
+This sample implements BC6H/BC7 encoding/decoding using DirectCompute 4.0 acceleration. BC6H and BC7 are two new block-compressed texture formats introduced in Direct3D 11 that target much better visual quality than previous BC texture formats.
+
+_Note that this functionality has been integrated into the DirectXTex library._
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/BC6HBC7-DirectCompute-35e8884a)
 
 # ComputeShaderSort11
 
