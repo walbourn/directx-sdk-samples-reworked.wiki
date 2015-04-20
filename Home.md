@@ -11,4 +11,14 @@ They have all been cleaned up to build using the Windows 8.x SDK that comes with
 
 # BC6HBC7EncoderCS
 
+This sample implements BC6H/BC7 encoding/decoding using DirectCompute 4.0 acceleration. BC6H and BC7 are two new block-compressed texture formats introduced in Direct3D 11 that target much better visual quality than previous BC texture formats.
+
+_Note that this functionality has been integrated into the DirectXTex library._
+
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/BC6HBC7-DirectCompute-35e8884a)
+
+# D3D11InstallHelper
+
+The D3D11InstallHelper sample is designed to simplify detection of the Direct3D 11 API, automatically install the system update if applicable to an end-user's computer, and to provide appropriate messages to the end-user on manual procedure if a newer Service Pack is required.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/Direct3D-11-Install-Helper-3044575e)
