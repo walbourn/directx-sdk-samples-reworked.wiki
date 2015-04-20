@@ -22,3 +22,9 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/BC6HBC7-DirectCompute-35
 The D3D11InstallHelper sample is designed to simplify detection of the Direct3D 11 API, automatically install the system update if applicable to an end-user's computer, and to provide appropriate messages to the end-user on manual procedure if a newer Service Pack is required.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/Direct3D-11-Install-Helper-3044575e)
+
+#Direct3D11Tutorials
+
+This is the DirectX SDK's Direct3D 11 tutorial series updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Tutorial-Win32-829979ef)
