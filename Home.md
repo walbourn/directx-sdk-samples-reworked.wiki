@@ -31,7 +31,7 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Tutorial-Win32-
 
 # Direct3D11TutorialsDXUT
 
-This is the DirectX SDK's Direct3D Tutorial08, Tutorial09, and Tutorial10 samples updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content. These are samples Win32 desktop DirectX 11.0 applications for Windows 8, Windows 7, and Windows Vista Service Pack 2 with the DirectX 11.0 runtime. 
+This is the DirectX SDK's Direct3D Tutorial08, Tutorial09, and Tutorial10 samples updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/DXUT-Tutorial-Win32-Sample-fe15e440)
 
