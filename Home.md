@@ -67,6 +67,12 @@ The D3D11InstallHelper sample is designed to simplify detection of the Direct3D 
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/Direct3D-11-Install-Helper-3044575e)
 
+# DynamicShaderLinkage11
+
+This Direct3D 11 sample demonstrates use of Shader Model 5 shader interfaces and Direct3D 11 support for linking shader interface methods at runtime.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/Dynamic-Shader-Linkage-504eda2d)
+
 # EmptyProject11
 
 This sample is a bare-bones DXUT application provided as a convenient starting point for your own Win32 desktop Direct3D 11 application. This is the minimum needed to get a DXUT-based application running, but it does nothing but clear the screen to a background color.
