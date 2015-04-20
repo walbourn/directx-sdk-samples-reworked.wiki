@@ -9,20 +9,6 @@ They have all been cleaned up to build using the Windows 8.x SDK that comes with
 * [Where is the DirectX SDK (2013 Edition)?](http://blogs.msdn.com/b/chuckw/archive/2013/07/01/where-is-the-directx-sdk-2013-edition.aspx)
 * [DirectX SDK Samples Catalog](http://blogs.msdn.com/b/chuckw/archive/2013/09/20/directx-sdk-samples-catalog.aspx)
 
-# BC6HBC7EncoderCS
-
-This sample implements BC6H/BC7 encoding/decoding using DirectCompute 4.0 acceleration. BC6H and BC7 are two new block-compressed texture formats introduced in Direct3D 11 that target much better visual quality than previous BC texture formats.
-
-_Note that this functionality has been integrated into the DirectXTex library._
-
-See [MSDN Code Gallery](https://code.msdn.microsoft.com/BC6HBC7-DirectCompute-35e8884a)
-
-# D3D11InstallHelper
-
-The D3D11InstallHelper sample is designed to simplify detection of the Direct3D 11 API, automatically install the system update if applicable to an end-user's computer, and to provide appropriate messages to the end-user on manual procedure if a newer Service Pack is required.
-
-See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/Direct3D-11-Install-Helper-3044575e)
-
 # Direct3D11Tutorials
 
 This is the DirectX SDK's Direct3D 11 tutorial series updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
@@ -34,6 +20,22 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Tutorial-Win32-
 This is the DirectX SDK's Direct3D Tutorial08, Tutorial09, and Tutorial10 samples updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/DXUT-Tutorial-Win32-Sample-fe15e440)
+
+# AdaptiveTessellationCS40
+
+AdaptiveTessellationCS40 demonstrates some adaptive tessellation techniques implemented using Compute Shader 4.0. You can use the radio buttons in the user interface to switch which tessellation schemes to use and observe how the tessellation pattern changes. The tessellation schemes implemented here are now identical to the triangle patch-based tessellation of Direct3D11 Tessellator Stage. So potentially the technique here could be a fallback solution for future games or other applications that use DirectX 11 hardware tessellation when they are running on devices that support only DirectX 10.x, because Compute Shader 4.0 runs on most DirectX 10.x-capable hardware.
+
+Compute Shader allows more general algorithms to be implemented on the GPU. While the fully featured Compute Shader 5.0 requires Direct3D 11 hardware, a subset of that—Compute Shader 4.x—runs on existing Direct3D 10-compatible hardware, if the driver supports it.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCompute-Graphics-425de5a8)
+
+# BC6HBC7EncoderCS
+
+This sample implements BC6H/BC7 encoding/decoding using DirectCompute 4.0 acceleration. BC6H and BC7 are two new block-compressed texture formats introduced in Direct3D 11 that target much better visual quality than previous BC texture formats.
+
+_Note that this functionality has been integrated into the DirectXTex library._
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/BC6HBC7-DirectCompute-35e8884a)
 
 # BasicCompute11
 
@@ -53,11 +55,41 @@ This sample demonstrates the basic usage of the DirectX 11 Compute Shader 4.0 fe
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCompute-Basic-Win32-7d5a7408)
 
+# D3D11InstallHelper
+
+The D3D11InstallHelper sample is designed to simplify detection of the Direct3D 11 API, automatically install the system update if applicable to an end-user's computer, and to provide appropriate messages to the end-user on manual procedure if a newer Service Pack is required.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/Direct3D-11-Install-Helper-3044575e)
+
 # EmptyProject11
 
 This sample is a bare-bones DXUT application provided as a convenient starting point for your own Win32 desktop Direct3D 11 application. This is the minimum needed to get a DXUT-based application running, but it does nothing but clear the screen to a background color.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Basic-DXUT-Win32-Samples-e59c0682)
+
+# FluidCS11
+
+This sample illustrates how to implement a simple optimized 2D particle fluid simulation. It uses a technique called Smoothed Particle Hydrodynamics to perform the fluid simulation based on the paper “Particle-Based Fluid Simulation for Interactive Applications” by Matthias Müller. To further optimize the simulation for the GPU, a spatial grid is implemented based on the article “Broad-Phase Collision Detection with CUDA” by Scott Le Grand.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCompute-Graphics-425de5a8)
+
+# HDRToneMappingCS11
+
+HDRToneMappingCS11 shows how to setup and run the compute shader(CS), which is one of the most exciting new features of Direct3D 11. Although the sample only utilizes the CS to implement HDR tone-mapping, the concept should extend easily to other post-processing algorithms, as well as to more general calculations.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCompute-Graphics-425de5a8)
+
+# NBodyGravityCS11
+
+This is one of the Compute Shader demos shown at GDC09. This sample shows an N-Body particle system implemented using Compute Shader 4.0. Because of benefits brought by Compute Shader, it achieves significantly higher frames per second than the previous NBodyGravity sample under the Direct3D 10 section, which was implemented using Direct3D 10 Pixel Shader and Geometry Shader.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCompute-Graphics-425de5a8)
+
+# OIT11
+
+Demonstrates a technique for achieving order-independent transparency in Direct3D 11.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCompute-Graphics-425de5a8)
 
 # SimpleSample11
 
