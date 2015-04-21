@@ -217,7 +217,7 @@ _Note: The `XInputSamples_2012` projects build using XInput 1.4 which requires W
 
 # DirectInput Samples
 
-These are the original DirectX SDK Win32 samples for the legacy  DirectInput API updated to build with Visual Studio 2012 without using the DirectX SDK.
+These are the original DirectX SDK Windows desktop samples for the legacy  DirectInput API updated to build with Visual Studio 2012 without using the DirectX SDK.
 
 * **Joystick** - The Joystick sample program obtains and displays joystick data.
 * **FFConst** - The FFConst sample program applies raw forces to a force-feedback input device, illustrating how a simulator-type application can use force feedback to generate forces computed by a physics engine.
@@ -229,7 +229,7 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectInput-Samples-8ac6
 
 ## CoreDetection
 
-This is the DirectX SDK's CoreDetection Win32 desktop sample updated to eliminate all dependencies on legacy DirectX SDK content.
+This is the DirectX SDK's CoreDetection Windows desktop sample updated to eliminate all dependencies on legacy DirectX SDK content.
 
 This sample also works around some known issues with the `GetLogicalProcessorInformation` API. See [KB932370](https://support.microsoft.com/en-us/kb/932370/).
 
