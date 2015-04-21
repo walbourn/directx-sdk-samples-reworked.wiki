@@ -151,11 +151,23 @@ Demonstrates a technique for achieving order-independent transparency in Direct3
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCompute-Graphics-425de5a8)
 
+# SimpleBezier11
+
+DirectX 11 introduces three new stages to the graphics pipeline: the Hull-Shader Stage, the fixed-function Tessellator Stage, and the Domain-Shader Stage. Together, these stages operate in between the vertex shader and geometry shader to provide the flexibility to implement a variety of different surface representations, including Bezier patches and subdivision surfaces. This sample demonstrates the basic usage of the DirectX 11 tessellation feature to render a simple cubic Bezier patch.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Tessellation-70afba2c)
+
 # SimpleSample11
 
 This sample can be used as a starting point for your own Win32 desktop Direct3D 11 application. This builds on EmptyProject11 by adding a simple status HUD, common controls, and access to the device settings dialog. 
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Basic-DXUT-Win32-Samples-e59c0682)
+
+# SubD11
+
+The SubD11 sample implements the algorithm described in the paper "Approximating Catmull-Clark Subdivision Surfaces with Bicubic Patches" by Charles Loop and Scott Schaefer. This sample is similar to the DirectX SDK SubD10 sample, except that it has been enhanced to take advantage of three new Direct3D 11 pipeline stages: the hull shader, the tessellator, and the domain shader.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Tessellation-70afba2c)
 
 # VarianceShadows11
 
