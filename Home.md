@@ -227,6 +227,16 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectInput-Samples-8ac6
 
 # Miscellaneous Samples
 
+## CoreDetection
+
+This is the DirectX SDK's CoreDetection Win32 desktop sample updated to eliminate all dependencies on legacy DirectX SDK content.
+
+This sample also works around some known issues with the `GetLogicalProcessorInformation` API. See [KB932370](https://support.microsoft.com/en-us/kb/932370/).
+
+See the [Coding For Multiple Cores on Xbox 360 and Microsoft Windows](https://msdn.microsoft.com/en-us/library/windows/desktop/ee416321.aspx) article for more information. 
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Core-Detection-Sample-7afd28f0)
+
 ## VideoMemory
 
 This is the DirectX SDK's VideoMemory sample updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
