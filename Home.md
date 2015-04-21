@@ -171,3 +171,25 @@ This sample demonstrates how to use the cascaded shadow map (CSM) algorithm with
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Shadow-Win32-2d72a4f2)
 
+# DirectInput
+
+These are the original DirectX SDK Win32 samples for the legacy  DirectInput API updated to build with Visual Studio 2012 without using the DirectX SDK.
+
+* **Joystick** - The Joystick sample program obtains and displays joystick data.
+* **FFConst** - The FFConst sample program applies raw forces to a force-feedback input device, illustrating how a simulator-type application can use force feedback to generate forces computed by a physics engine.
+* **CustomFormat** - This sample illustrates the use of a custom data format.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectInput-Samples-8ac6f5e3)
+
+# XInput
+
+This is a collection of the DirectX SDK's original XInput samples updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
+
+* **RumbleController** - This sample demonstrates XInput's force-feedback rumble API, XInputSetState. This API is available in all versions of XInput.
+* **SimpleController** - This sample demonstrates XInput's most basic API, XInputGetState. This API is available in all versions of XInput.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/XInput-Win32-Samples-cc25ce24)
+
+_Note: The `XInputSamples_2012` projects build using XInput 1.4 which requires Windows 8 or later and XInput 9.1.0 which works on Windows Vista or later. The `XInputSamples_2012_DXSDK` projects build using XInput 1.3 which requires the legacy DirectX SDK. See [this post](http://blogs.msdn.com/b/chuckw/archive/2012/04/26/xinput-and-windows-8-consumer-preview.aspx)._
+
+
