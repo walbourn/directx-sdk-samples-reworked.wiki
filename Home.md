@@ -21,6 +21,12 @@ This is the DirectX SDK's Direct3D Tutorial08, Tutorial09, and Tutorial10 sample
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/DXUT-Tutorial-Win32-Sample-fe15e440)
 
+# Direct3D11TutorialsFX11
+
+The original Direct3D 10 tutorial series covered Win32 basics in Tutorial01 - Tutorial07, DXUT in Tutorial08 - Tutorial10, and then Effects 10 in Tutorial11 - Tutorial14. This is Tutorial11 - Tutorial14 updated to use the DXUT for Direct3D 11 framework and Effects 11 library for Win32 desktop applications.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Effects-Tutorial-Win32-b03b8501)
+
 # AdaptiveTessellationCS40
 
 AdaptiveTessellationCS40 demonstrates some adaptive tessellation techniques implemented using Compute Shader 4.0. You can use the radio buttons in the user interface to switch which tessellation schemes to use and observe how the tessellation pattern changes. The tessellation schemes implemented here are now identical to the triangle patch-based tessellation of Direct3D11 Tessellator Stage. So potentially the technique here could be a fallback solution for future games or other applications that use DirectX 11 hardware tessellation when they are running on devices that support only DirectX 10.x, because Compute Shader 4.0 runs on most DirectX 10.x-capable hardware.
