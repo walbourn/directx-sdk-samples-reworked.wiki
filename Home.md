@@ -248,3 +248,23 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/Core-Detection-Sample-7a
 This is the DirectX SDK's VideoMemory sample updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectX-Video-Memory-ee7d8319)
+
+# InstallHelpers
+
+## D3D11InstallHelper
+
+The D3D11InstallHelper sample is designed to simplify detection of the Direct3D 11 API, automatically install the system update if applicable to an end-user's computer, and to provide appropriate messages to the end-user on manual procedure if a newer Service Pack is required.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-11-Install-Helper-3044575e)
+
+## FirewallInstallHelper
+
+The FirewallInstallHelper is a sample DLL that can be called from an installer to register an application with the Windows Firewall exception list.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Windows-Firewall-Install-c87391b9)
+
+## GameuxInstallHelper
+
+The GameuxInstallHelper is a DLL for use with install/setup programs to handle registration of Game Definition Files (GDF) with Windows Vista, Windows 7, and Windows 8 desktop games. For Windows 7 and Windows 8, the utility registers the GDFv2 schema data file using IGameExplorer2. For Windows Vista, the utility handles the additional manual steps required for registering a GDFv2 schema data file using the IGameExplorer interface.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/GameuxInstallHelper-6a9335ca)
