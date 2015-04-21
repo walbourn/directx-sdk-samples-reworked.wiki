@@ -1,6 +1,6 @@
 # DirectX SDK Samples
 
-This repro contains samples that originally shipped in the legacy DirectX SDK. These are all **Windows desktop** DirectX 11.0 applications for Windows Vista Service Pack 2 with the DirectX 11.0 runtime or later.
+This repro contains samples that originally shipped in the legacy DirectX SDK. These are all **Windows desktop** applications for Windows Vista Service Pack 2 with the DirectX 11.0 runtime or later.
 
 They have all been cleaned up to build using the Windows 8.x SDK that comes with Visual Studio 2012 or later, and DO NOT require the DirectX SDK to build.
 
@@ -126,6 +126,12 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCom
 This is the Direct3D 10 Instancing sample updated for Direct3D 11.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Effects-11-Win32-Samples-cce82a4d)
+
+# MultithreadedRendering11
+
+This is the DirectX SDK's MultithreadedRendering11 sample updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content. 
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Multithreaded-d02193c0)
 
 # NBodyGravityCS11
 
