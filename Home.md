@@ -47,6 +47,14 @@ This sample loads a mesh, create vertex and pixel shaders from files, and then u
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Basic-DXUT-Win32-Samples-e59c0682)
 
+# BasicHLSLFX11
+
+This sample loads a mesh, create vertex and pixel shaders from files, and then uses the shaders to render the mesh.
+
+_This is a Direct3D 11 version of the Direct3D 10 BasicHLSL10 sample.  BasicHLSL11 is a version of the same sample that does not make use of Effects 11._
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Effects-11-Win32-Samples-cce82a4d)
+
 # BC6HBC7EncoderCS
 
 This sample implements BC6H/BC7 encoding/decoding using DirectCompute 4.0 acceleration. BC6H and BC7 are two new block-compressed texture formats introduced in Direct3D 11 that target much better visual quality than previous BC texture formats.
@@ -79,11 +87,27 @@ This Direct3D 11 sample demonstrates use of Shader Model 5 shader interfaces and
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/Dynamic-Shader-Linkage-504eda2d)
 
+# DynamicShaderLinkageFX11
+
+This sample loads a mesh, create vertex and pixel shaders from files, and then uses the shaders to render the mesh.
+
+_This is an Effects 11 version of the Direct3D 11 sample DynamicShaderLinkage11_
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Effects-11-Win32-Samples-cce82a4d)
+
 # EmptyProject11
 
 This sample is a bare-bones DXUT application provided as a convenient starting point for your own Win32 desktop Direct3D 11 application. This is the minimum needed to get a DXUT-based application running, but it does nothing but clear the screen to a background color.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Basic-DXUT-Win32-Samples-e59c0682)
+
+# FixedFuncEMUFX11
+
+This sample attempts to emulate certain aspects of the Direct3D 9 fixed function pipeline in a Direct3D 11 environment.
+
+_This is a Direct3D 11 version of the Direct3D 10 FixedFuncEMU sample._
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Effects-11-Win32-Samples-cce82a4d)
 
 # FluidCS11
 
@@ -96,6 +120,12 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCom
 HDRToneMappingCS11 shows how to setup and run the compute shader(CS), which is one of the most exciting new features of Direct3D 11. Although the sample only utilizes the CS to implement HDR tone-mapping, the concept should extend easily to other post-processing algorithms, as well as to more general calculations.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCompute-Graphics-425de5a8)
+
+# InstancingFX11
+
+This is the Direct3D 10 Instancing sample updated for Direct3D 11.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Effects-11-Win32-Samples-cce82a4d)
 
 # NBodyGravityCS11
 
