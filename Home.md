@@ -179,6 +179,12 @@ _Note that this functionality has been integrated into the DirectXTex library._
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/BC6HBC7-DirectCompute-35e8884a)
 
+## GDFTrace
+
+The Game Definition File Validator (GDFTrace.exe) utility is a debugging aid for working with Game Definition File Editor (GDF) files for Windows Vista, Windows 7, Windows 8, and Windows 8.1 Preview. It is a command-line tool for validating the XML against the schema, displaying a 'human readiable' summary, and generating validation warnings. It can be used either directly extracting the GDF from the containing EXE/DLL file, or against the 'raw' XML file.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/GDF-Trace-5389d1b4)
+
 # XAudio2 Samples
 
 This is a collection of the DirectX SDK's original XAudio2 samples updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
