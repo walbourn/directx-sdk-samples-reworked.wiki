@@ -71,7 +71,7 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Shadow-Win32-2d
 
 # Collision
 
-This sample demonstrates DirectXMath using the DirectX Tool Kit and DXUT for Direct3D 11 framework for Win32 desktop applications.
+This sample demonstrates DirectXMath using the DirectX Tool Kit and DXUT for Direct3D 11 framework for Windows desktop applications.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectXMath-Win32-Sample-f365b9e5)
 
@@ -97,7 +97,7 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/Effects-11-Win32-Samples
 
 # EmptyProject11
 
-This sample is a bare-bones DXUT application provided as a convenient starting point for your own Win32 desktop Direct3D 11 application. This is the minimum needed to get a DXUT-based application running, but it does nothing but clear the screen to a background color.
+This sample is a bare-bones DXUT application provided as a convenient starting point for your own Windows desktop Direct3D 11 application. This is the minimum needed to get a DXUT-based application running, but it does nothing but clear the screen to a background color.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Basic-DXUT-Win32-Samples-e59c0682)
 
@@ -153,7 +153,7 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Tessellation-70
 
 # SimpleSample11
 
-This sample can be used as a starting point for your own Win32 desktop Direct3D 11 application. This builds on EmptyProject11 by adding a simple status HUD, common controls, and access to the device settings dialog. 
+This sample can be used as a starting point for your own Windows desktop Direct3D 11 application. This builds on EmptyProject11 by adding a simple status HUD, common controls, and access to the device settings dialog. 
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Basic-DXUT-Win32-Samples-e59c0682)
 
