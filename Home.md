@@ -224,3 +224,11 @@ These are the original DirectX SDK Win32 samples for the legacy  DirectInput API
 * **CustomFormat** - This sample illustrates the use of a custom data format.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectInput-Samples-8ac6f5e3)
+
+# Miscellaneous Samples
+
+## VideoMemory
+
+This is the DirectX SDK's VideoMemory sample updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectX-Video-Memory-ee7d8319)
