@@ -200,8 +200,9 @@ Also contains a **Common** folder
 
 * The **XBWTool** command-line tool is a simple way to build XACT-style wave banks without using the legacy DirectX SDK's XACT tool or XACTBLD command-line tool. It can be used to build .xwb files suitable for both the XAudio2AsyncStream or XAudio2WaveBank samples, and are binary compatible with the XACT3 DirectX SDK (June 2010) wave bank format. This tool cannot generate XACT sound banks. 
 
-
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/XAudio2-Win32-Samples-024b3933)
+
+_Note: The `XAudio2Samples_2012` projects build using XAudio 2.8 which requires Windows 8 or later. The `XAudio2Samples_2012_DXSDK` projects build using XAudio 2.7 which requires the legacy DirectX SDK. See [this post](http://blogs.msdn.com/b/chuckw/archive/2012/04/02/xaudio2-and-windows-8-consumer-preview.aspx)._
 
 # XInput Samples
 
