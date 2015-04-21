@@ -17,13 +17,13 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Tutorial-Win32-
 
 # Direct3D11TutorialsDXUT
 
-This is the DirectX SDK's Direct3D Tutorial08, Tutorial09, and Tutorial10 samples updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
+The original Direct3D 10 tutorial series covered Win32 basics in Tutorial01 - Tutorial07, and DXUT in Tutorial08 - Tutorial10. This is Tutorial08 - Tutorial 11 updated to use [DXUT for Direct3D 11 framework](http://go.microsoft.com/fwlink/?LinkId=320437) for Windows desktop applications.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/DXUT-Tutorial-Win32-Sample-fe15e440)
 
 # Direct3D11TutorialsFX11
 
-The original Direct3D 10 tutorial series covered Win32 basics in Tutorial01 - Tutorial07, DXUT in Tutorial08 - Tutorial10, and then Effects 10 in Tutorial11 - Tutorial14. This is Tutorial11 - Tutorial14 updated to use the DXUT for Direct3D 11 framework and Effects 11 library for Win32 desktop applications.
+The original Direct3D 10 tutorial series covered Win32 basics in Tutorial01 - Tutorial07, DXUT in Tutorial08 - Tutorial10, and then Effects 10 in Tutorial11 - Tutorial14. This is Tutorial11 - Tutorial14 updated to use the DXUT for Direct3D 11 framework and [Effects 11 library](http://go.microsoft.com/fwlink/p/?LinkId=271568) for Windows desktop applications.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Effects-Tutorial-Win32-b03b8501)
 
