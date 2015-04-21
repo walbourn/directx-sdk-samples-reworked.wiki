@@ -63,6 +63,12 @@ _Note that this functionality has been integrated into the DirectXTex library._
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/BC6HBC7-DirectCompute-35e8884a)
 
+# CascadedShadowMaps11
+
+This sample demonstrates the cascaded shadow map (CSM) algorithm. This algorithm also demonstrates several techniques that can be used to make efficient use of the shadow map. 
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Shadow-Win32-2d72a4f2)
+
 # Collision
 
 This sample demonstrates DirectXMath using the DirectX Tool Kit and DXUT for Direct3D 11 framework for Win32 desktop applications.
@@ -150,4 +156,12 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCom
 This sample can be used as a starting point for your own Win32 desktop Direct3D 11 application. This builds on EmptyProject11 by adding a simple status HUD, common controls, and access to the device settings dialog. 
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Basic-DXUT-Win32-Samples-e59c0682)
+
+# VarianceShadows11
+
+VarianceShadows11 demonstrates how to integrate cascaded shadow maps with variance shadow maps.
+
+This sample demonstrates how to use the cascaded shadow map (CSM) algorithm with the variance shadow map (VSM) algorithm. This sample is an extension of the CascadedShadowMaps11 sample. Percentage closer filtering has been removed and variance shadow maps have been added.
+
+See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Shadow-Win32-2d72a4f2)
 
