@@ -17,3 +17,5 @@
 [Effects 11](https://github.com/Microsoft/FX11)
 
 [DXUT11](https://github.com/Microsoft/DXUT)
+
+[Content Exporter](https://github.com/walbourn/contentexporter)
