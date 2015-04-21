@@ -81,12 +81,6 @@ This sample demonstrates the basic usage of the DirectX 11 Compute Shader 4.0 fe
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/DirectCompute-Basic-Win32-7d5a7408)
 
-# D3D11InstallHelper
-
-The D3D11InstallHelper sample is designed to simplify detection of the Direct3D 11 API, automatically install the system update if applicable to an end-user's computer, and to provide appropriate messages to the end-user on manual procedure if a newer Service Pack is required.
-
-See [MSDN Code Gallery](https://code.msdn.microsoft.com/windowsdesktop/Direct3D-11-Install-Helper-3044575e)
-
 # DynamicShaderLinkage11
 
 This Direct3D 11 sample demonstrates use of Shader Model 5 shader interfaces and Direct3D 11 support for linking shader interface methods at runtime.
