@@ -17,7 +17,7 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Tutorial-Win32-
 
 # Direct3D11TutorialsDXUT
 
-The original Direct3D 10 tutorial series covered Win32 basics in Tutorial01 - Tutorial07, and DXUT in Tutorial08 - Tutorial10. This is Tutorial08 - Tutorial 11 updated to use [DXUT for Direct3D 11 framework](http://go.microsoft.com/fwlink/?LinkId=320437) for Windows desktop applications.
+The original Direct3D 10 tutorial series covered Win32 basics in Tutorial01 - Tutorial07, and DXUT in Tutorial08 - Tutorial10. This is Tutorial08 - Tutorial 10 updated to use [DXUT for Direct3D 11 framework](http://go.microsoft.com/fwlink/?LinkId=320437) for Windows desktop applications.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/DXUT-Tutorial-Win32-Sample-fe15e440)
 
