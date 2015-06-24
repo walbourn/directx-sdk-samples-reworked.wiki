@@ -19,3 +19,5 @@
 [DXUT11](https://github.com/Microsoft/DXUT)
 
 [Content Exporter](https://github.com/walbourn/contentexporter)
+
+[DirectX Tool Kit Samples](https://github.com/walbourn/directxtk-samples)
