@@ -208,7 +208,7 @@ Also contains a **Common** folder
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/XAudio2-Win32-Samples-024b3933)
 
-_Note: The `XAudio2Samples_2012` projects build using XAudio 2.8 which requires Windows 8 or later. The `XAudio2Samples_2012_DXSDK` projects build using XAudio 2.7 which requires the legacy DirectX SDK. See [this post](http://blogs.msdn.com/b/chuckw/archive/2012/04/02/xaudio2-and-windows-8-consumer-preview.aspx)._
+_Note: The `XAudio2Samples_201x` projects build using XAudio 2.8 which requires Windows 8 or later. The `XAudio2Samples_201x_DXSDK` projects build using XAudio 2.7 which requires the legacy DirectX SDK. See [this post](http://blogs.msdn.com/b/chuckw/archive/2012/04/02/xaudio2-and-windows-8-consumer-preview.aspx). The ``XAudio2Samples_2015_Win10`` projects build using XAudio 2.9 which requires the Windows 10 SDK. See [this post](http://blogs.msdn.com/b/chuckw/archive/2015/07/30/windows-10-sdk-rtm.aspx)._
 
 # XInput Samples
 
