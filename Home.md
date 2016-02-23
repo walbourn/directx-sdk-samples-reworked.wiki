@@ -2,7 +2,7 @@
 
 This repo contains samples that originally shipped in the legacy DirectX SDK. These are all **Windows desktop** applications for Windows Vista Service Pack 2 with the DirectX 11.0 runtime or later.
 
-They have all been cleaned up to build using the Windows 8.x SDK that comes with Visual Studio 2012 or later, and DO NOT require the DirectX SDK to build.
+They have all been cleaned up to build using the Windows 8.1 SDK that comes with Visual Studio 2013 or later, and DO NOT require the DirectX SDK to build.
 
 * [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ee663275.aspx)
 * [Where is the DirectX SDK?](http://blogs.msdn.com/b/chuckw/archive/2012/03/22/where-is-the-directx-sdk.aspx)
@@ -13,7 +13,7 @@ They have all been cleaned up to build using the Windows 8.x SDK that comes with
 
 ## Direct3D11Tutorials
 
-This is the DirectX SDK's Direct3D 11 tutorial series updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
+This is the DirectX SDK's Direct3D 11 tutorial series updated to use Visual Studio 2013 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Tutorial-Win32-829979ef)
 
@@ -119,7 +119,7 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/Effects-11-Win32-Samples
 
 ## MultithreadedRendering11
 
-This is the DirectX SDK's MultithreadedRendering11 sample updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content. 
+This is the DirectX SDK's MultithreadedRendering11 sample updated to use Visual Studio 2013 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content. 
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Multithreaded-d02193c0)
 
@@ -187,7 +187,7 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/GDF-Trace-5389d1b4)
 
 # XAudio2 Samples
 
-This is a collection of the DirectX SDK's original XAudio2 samples updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
+This is a collection of the DirectX SDK's original XAudio2 samples updated to use Visual Studio 2013 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content.
 
 * **XAudio2BasicSound** - This sample demonstrates the XAudio2 API by showing you how to initialize the XAudio2 engine, create a mastering voice, and play sample files.
 * **XAudio2AsyncStream** - This sample shows you how to play streaming audio using asynchronous file I/O  and the XAudio2 API. _Note: Originally called "XAudio2BasicStream" in the legacy DirectX SDK._
@@ -212,14 +212,14 @@ _Note: The `XAudio2Samples_201x` projects build using XAudio 2.8 which requires 
 
 # XInput Samples
 
-This is a collection of the DirectX SDK's original XInput samples updated to use Visual Studio 2012 and the Windows SDK 8.0 without any dependencies on legacy DirectX SDK content.
+This is a collection of the DirectX SDK's original XInput samples updated to use Visual Studio 2013 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content.
 
 * **RumbleController** - This sample demonstrates XInput's force-feedback rumble API, XInputSetState. This API is available in all versions of XInput.
 * **SimpleController** - This sample demonstrates XInput's most basic API, XInputGetState. This API is available in all versions of XInput.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/XInput-Win32-Samples-cc25ce24)
 
-_Note: The `XInputSamples_2012` projects build using XInput 1.4 which requires Windows 8 or later and XInput 9.1.0 which works on Windows Vista or later. The `XInputSamples_2012_DXSDK` projects build using XInput 1.3 which requires the legacy DirectX SDK. See [this post](http://blogs.msdn.com/b/chuckw/archive/2012/04/26/xinput-and-windows-8-consumer-preview.aspx)._
+_Note: The `XInputSamples_201x` projects build using XInput 1.4 which requires Windows 8 or later and XInput 9.1.0 which works on Windows Vista or later. The `XInputSamples_201x_DXSDK` projects build using XInput 1.3 which requires the legacy DirectX SDK. See [this post](http://blogs.msdn.com/b/chuckw/archive/2012/04/26/xinput-and-windows-8-consumer-preview.aspx)._
 
 # DirectInput Samples
 
