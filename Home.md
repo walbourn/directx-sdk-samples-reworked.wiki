@@ -12,7 +12,7 @@ They have all been cleaned up to build using the Windows 8.1 SDK that comes with
 
 * ``*_2013`` projects build with Visual Studio 2013 Update 5
 * ``*_2015`` projects build with Visual Studio 2015 Update 2
-* ``*_2015_Win10`` projects build with Visual Studio 2015 Update 2 with Windows Tools 1.3 (10586) installed
+* ``*_2015_Win10`` projects build with Visual Studio 2015 Update 2 with Windows Tools 1.3 (10586)
 
 # Tutorials
 
