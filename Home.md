@@ -5,9 +5,14 @@ This repo contains samples that originally shipped in the legacy DirectX SDK. Th
 They have all been cleaned up to build using the Windows 8.1 SDK that comes with Visual Studio 2013 or later, and DO NOT require the DirectX SDK to build.
 
 * [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ee663275.aspx)
-* [Where is the DirectX SDK?](http://blogs.msdn.com/b/chuckw/archive/2012/03/22/where-is-the-directx-sdk.aspx)
-* [Where is the DirectX SDK (2013 Edition)?](http://blogs.msdn.com/b/chuckw/archive/2013/07/01/where-is-the-directx-sdk-2013-edition.aspx)
+* [Where is the DirectX SDK (2015 Edition)?](https://blogs.msdn.microsoft.com/chuckw/2015/08/05/where-is-the-directx-sdk-2015-edition/)
 * [DirectX SDK Samples Catalog](http://blogs.msdn.com/b/chuckw/archive/2013/09/20/directx-sdk-samples-catalog.aspx)
+
+# Projects
+
+* ``*_2013`` projects build with Visual Studio 2013 Update 5
+* ``*_2015`` projects build with Visual Studio 2015 Update 2
+* ``*_2015_Win10`` projects build with Visual Studio 2015 Update 2 with Windows Tools 1.3 (10586) installed
 
 # Tutorials
 
