@@ -7,6 +7,7 @@ They have all been cleaned up to build using the Windows 8.x SDK or Windows 10 S
 * [MSDN](https://msdn.microsoft.com/en-us/library/windows/desktop/ee663275.aspx)
 * [Where is the DirectX SDK (2015 Edition)?](https://blogs.msdn.microsoft.com/chuckw/2015/08/05/where-is-the-directx-sdk-2015-edition/)
 * [DirectX SDK Samples Catalog](http://blogs.msdn.com/b/chuckw/archive/2013/09/20/directx-sdk-samples-catalog.aspx)
+* [The Zombie DirectX SDK](https://blogs.msdn.microsoft.com/chuckw/2015/03/23/the-zombie-directx-sdk/)
 
 # Projects
 
