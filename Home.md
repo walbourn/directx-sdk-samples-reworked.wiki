@@ -19,7 +19,7 @@ They have all been cleaned up to build using the Windows 8.x SDK or Windows 10 S
 
 ## Direct3D11Tutorials
 
-This is the DirectX SDK's Direct3D 11 tutorial series updated to use Visual Studio 2013 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content.
+This is the DirectX SDK's Direct3D 11 tutorial series updated to use Visual Studio 2015 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Tutorial-Win32-829979ef)
 
@@ -125,7 +125,7 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/Effects-11-Win32-Samples
 
 ## MultithreadedRendering11
 
-This is the DirectX SDK's MultithreadedRendering11 sample updated to use Visual Studio 2013 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content. 
+This is the DirectX SDK's MultithreadedRendering11 sample updated to use Visual Studio 2015 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content. 
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/Direct3D-Multithreaded-d02193c0)
 
@@ -193,7 +193,7 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/GDF-Trace-5389d1b4)
 
 # XAudio2 Samples
 
-This is a collection of the DirectX SDK's original XAudio2 samples updated to use Visual Studio 2013 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content.
+This is a collection of the DirectX SDK's original XAudio2 samples updated to use Visual Studio 2015 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content.
 
 * **XAudio2BasicSound** - This sample demonstrates the XAudio2 API by showing you how to initialize the XAudio2 engine, create a mastering voice, and play sample files.
 * **XAudio2AsyncStream** - This sample shows you how to play streaming audio using asynchronous file I/O  and the XAudio2 API. _Note: Originally called "XAudio2BasicStream" in the legacy DirectX SDK._
@@ -218,7 +218,7 @@ _Note: The `XAudio2Samples_201x` projects build using XAudio 2.8 which requires 
 
 # XInput Samples
 
-This is a collection of the DirectX SDK's original XInput samples updated to use Visual Studio 2013 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content.
+This is a collection of the DirectX SDK's original XInput samples updated to use Visual Studio 2015 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content.
 
 * **RumbleController** - This sample demonstrates XInput's force-feedback rumble API, XInputSetState. This API is available in all versions of XInput.
 * **SimpleController** - This sample demonstrates XInput's most basic API, XInputGetState. This API is available in all versions of XInput.
@@ -229,7 +229,7 @@ _Note: The `XInputSamples_201x` projects build using XInput 1.4 which requires W
 
 # DirectInput Samples
 
-These are the original DirectX SDK Windows desktop samples for the legacy  DirectInput API updated to build with Visual Studio 2013 without using the DirectX SDK.
+These are the original DirectX SDK Windows desktop samples for the legacy  DirectInput API updated to build with Visual Studio 2015 without using the DirectX SDK.
 
 * **Joystick** - The Joystick sample program obtains and displays joystick data.
 * **FFConst** - The FFConst sample program applies raw forces to a force-feedback input device, illustrating how a simulator-type application can use force feedback to generate forces computed by a physics engine.
@@ -251,7 +251,7 @@ See [MSDN Code Gallery](https://code.msdn.microsoft.com/Core-Detection-Sample-7a
 
 ## VideoMemory
 
-This is the DirectX SDK's VideoMemory sample updated to use Visual Studio 2013 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content.
+This is the DirectX SDK's VideoMemory sample updated to use Visual Studio 2015 and the Windows SDK 8.1 without any dependencies on legacy DirectX SDK content.
 
 See [MSDN Code Gallery](https://code.msdn.microsoft.com/DirectX-Video-Memory-ee7d8319)
 
