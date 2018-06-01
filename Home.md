@@ -13,7 +13,7 @@ They have all been cleaned up to build using the Windows 8.x SDK or Windows 10 S
 
 * ``*_2015`` projects build with Visual Studio 2015 Update 3
 * ``*_2015_Win10`` projects build with Visual Studio 2015 Update 3 with Windows Tools 1.4 (14393)
-* ``*_2015_Win10`` projects build with Visual Studio 2017 (15.4 update) with Windows 10 SDK (16299)
+* ``*_2015_Win10`` projects build with Visual Studio 2017 ([15.7 update](https://blogs.msdn.microsoft.com/chuckw/2018/05/07/vs-2017-15-7-update/)) or later with Windows 10 SDK ([17134](https://blogs.msdn.microsoft.com/chuckw/2018/05/02/windows-10-april-2018-update-sdk/))
 
 # Tutorials
 
