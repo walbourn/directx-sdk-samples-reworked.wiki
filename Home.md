@@ -9,6 +9,8 @@ They have all been cleaned up to build using the Windows SDK, and _DO NOT_ requi
 * [DirectX SDK Samples Catalog](https://walbourn.github.io/directx-sdk-samples-catalog/)
 * [The Zombie DirectX SDK](https://aka.ms/AA4gfea)
 
+> Direct3D 9, Direct3D 10, and other legacy DirectX SDK samples can be found in the [directx-sdk-legacy-samples](https://github.com/walbourn/directx-sdk-legacy-samples/wiki) repo.
+
 # Projects
 
 * ``*_2017`` projects build with Visual Studio 2017 using the Windows 10 SDK (17763)
