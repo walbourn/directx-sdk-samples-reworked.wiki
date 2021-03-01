@@ -10,6 +10,8 @@
 
 # Related Projects
 
+[directx-sdk-legacy-samples](https://github.com/walbourn/directx-sdk-legacy-samples)
+
 [DirectX Tool Kit](https://github.com/Microsoft/DirectXTK)
 
 [DirectXTex](https://github.com/Microsoft/DirectXTex)
