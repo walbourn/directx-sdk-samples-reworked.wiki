@@ -13,7 +13,6 @@ They have all been cleaned up to build using the Windows SDK, and _DO NOT_ requi
 
 # Projects
 
-* ``*_2017`` projects build with Visual Studio 2017 using the Windows 10 SDK (17763)
 * ``*_2019`` projects build with Visual Studio 2019 using the Windows 10 SDK installed
 
 # Tutorials
