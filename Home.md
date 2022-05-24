@@ -1,6 +1,6 @@
 # DirectX SDK Samples
 
-This repo contains samples that originally shipped in the legacy DirectX SDK. These are all **Windows desktop** applications for Windows Vista Service Pack 2 with the DirectX 11.0 runtime or later.
+This repo contains samples that originally shipped in the legacy DirectX SDK. These are all **Windows desktop** applications for Windows 7 Service Pack 1 or later.
 
 They have all been cleaned up to build using the Windows SDK, and _DO NOT_ require the DirectX SDK to build. Projects for Visual Studio 2019 are provided.
 
