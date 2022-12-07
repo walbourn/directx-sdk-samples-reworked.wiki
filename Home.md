@@ -1,4 +1,4 @@
-[![GitHub Release Date](https://img.shields.io/github/release-date/walbourn/directx-sdk-samples?style=for-the-badge)](https://github.com/microsoft/DXUT/releases/latest) ![GitHub last commit](https://img.shields.io/github/last-commit/walbourn/directx-sdk-samples?style=for-the-badge) ![Azure DevOps Win32](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2208?style=for-the-badge)
+[![GitHub Release Date](https://img.shields.io/github/release-date/walbourn/directx-sdk-samples?style=for-the-badge)](https://github.com/microsoft/DXUT/releases/latest) ![GitHub last commit](https://img.shields.io/github/last-commit/walbourn/directx-sdk-samples?style=for-the-badge) ![Azure DevOps Win32](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2214?style=for-the-badge)
 
 # DirectX SDK Samples
 
