@@ -1,8 +1,4 @@
-[![GitHub Release Date](https://img.shields.io/github/release-date/walbourn/directx-sdk-samples?style=for-the-badge)](https://github.com/microsoft/DXUT/releases/latest) ![GitHub last commit](https://img.shields.io/github/last-commit/walbourn/directx-sdk-samples?style=for-the-badge)
-
-![Azure DevOps Win32](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2214?style=for-the-badge) ![Azure DevOps CMake](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2255?label=BUILD%20%28CMake%29&style=for-the-badge)
-![Azure DevOps MinGW](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2256?label=BUILD%20%28MinGW%29&style=for-the-badge)
-
+> I have migrated this content to a more 'official' location on GitHub: https://github.com/microsoft/DirectX-SDK-Samples. This repo will be deleted in a few months.
 
 # DirectX SDK Samples
 
